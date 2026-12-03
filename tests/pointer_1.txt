@@ -1,0 +1,6 @@
+$ printf "907\\n" | ./pointer
+Butun son kiriting:
+Yigindi: 16
+Raqamlar soni: 3
+Yigindi manzili: 0x7fff79bfb558
+$ exit status: 0

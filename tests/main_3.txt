@@ -1,0 +1,6 @@
+$ printf "0\\n" | ./main
+Butun son kiriting:
+Yigindi: 0
+Raqamlar soni: 1
+Teskari: 0
+$ exit status: 0

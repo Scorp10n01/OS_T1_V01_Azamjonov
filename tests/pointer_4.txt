@@ -1,0 +1,4 @@
+$ printf "12x\\n" | ./pointer
+Butun son kiriting:
+Xato: int oraligidagi butun son kerak.
+$ exit status: 1

@@ -1,0 +1,6 @@
+$ printf "-2147483648\\n" | ./main
+Butun son kiriting:
+Yigindi: 47
+Raqamlar soni: 10
+Teskari: -8463847412
+$ exit status: 0

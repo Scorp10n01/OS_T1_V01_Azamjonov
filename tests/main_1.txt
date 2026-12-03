@@ -1,0 +1,6 @@
+$ printf "12345\\n" | ./main
+Butun son kiriting:
+Yigindi: 15
+Raqamlar soni: 5
+Teskari: 54321
+$ exit status: 0
